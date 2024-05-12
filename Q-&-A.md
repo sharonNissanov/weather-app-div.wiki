@@ -4,9 +4,6 @@ Here I will explain about the project
 **A**: I opted for https://www.weatherapi.com/, its a weather API that offers reduced data payload,\
 is free to use, and provides a forecast for 14 days ahead.
 
-### Q: Why have I decided to inject the dynamic element the the start of the target element (prepend)?
-**A**:
-
 ### Q: Why did I decide to deploy the project with Netlify?
 **A**: I wanted to find the most elegant way to inject the dynamic weather div.\
 I initially attempted to use fetch, but encountered numerous CORS errors.\
@@ -36,6 +33,7 @@ triggering the event only when the user has finished making their selection or m
 By using the change event, the API call is made only once, when the user has finalized their\
 input and moves on to another part of the form or element, rather than triggering potentially\
 numerous unnecessary calls for each keystroke or input change.
+
 ### Q: what were the difficulties in this development?
 **A**:
 
