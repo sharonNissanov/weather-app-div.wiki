@@ -14,8 +14,8 @@ Here I will explain about the project
 
 ### Q: what would I improve?
 **A**: 1. Utilize the language API to create a dropdown menu containing all available languages. \
-This would enhance user-friendliness by providing a more intuitive and accessible way for users to select their preferred language.
-2. Add an info icon next to the input field to provide additional information about the input. This information could include guidance such as "You can enter the name of a city or its coordinates, then press Enter or click on the screen to proceed." This ensures that users have clear instructions on how to interact with the input field.
+This would enhance user-friendliness by providing a more intuitive and accessible way for users to select their preferred language. \
+ **2.** Add an info icon next to the input field to provide additional information about the input. This information could include guidance such as "You can enter the name of a city or its coordinates, then press Enter or click on the screen to proceed." This ensures that users have clear instructions on how to interact with the input field.
 
 ### Q: what were the difficulties in this development?
 
