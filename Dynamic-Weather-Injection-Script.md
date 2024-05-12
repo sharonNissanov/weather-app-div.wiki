@@ -13,6 +13,9 @@ script.src = "https://cdn.jsdelivr.net/gh/sharonNissanov/weather-app-div@main/so
 Optionally, you can provide the ID of the target element as a query parameter in the URL, like ?targetID=myElement.
 3. Customize Styles (Optional): If desired, you can customize the styling of the injected iframe by modifying the setIframeContainerStyle() and setIframeStyle() functions within the script.
 
+## Requirements
+Internet connection to fetch weather data from the Weather API.
+
 ## Need Help? 
 If you need assistance or have any questions about using this script, please don't hesitate to reach out to me via email\
 or by opening an issue on the [GitHub repository](https://github.com/sharonNissanov/weather-app-div).
