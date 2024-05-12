@@ -4,7 +4,10 @@ Here I will explain about the project
 **A**: reduce data, free, display forecast of 14 days .......
 
 ### Q: Why have I decided to inject the dynamic element the the start of the target element (prepend)?
-**A**: 
+**A**:
+
+### Q: Why have I decided to deploy the project?
+**A**:  
 
 ### Q: What should you check before injecting the div with divId?
 **A**: Before injecting the div with the specified divId, it's essential to ensure that the target element is visible or that its display property is not set to none. This check helps prevent injecting elements into hidden or non-visible areas of the page, ensuring that the injected content is displayed correctly and consistently to users.
