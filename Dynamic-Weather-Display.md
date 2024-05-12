@@ -5,6 +5,11 @@ The main JavaScript function allows you to create a dynamic weather display on a
 It fetches weather data from an API and calculates the average temperature for each day of the week. Then, it constructs weather cards for the upcoming 7 days starting from the current date, 
 displaying weather icons, descriptions, and temperatures.
 
+## Usage
+1. Download or clone the project and run the index.html file to see the project in action on your computer.
+2. Include the buildDynamicWeatherDiv() function in your JavaScript code.
+Call buildDynamicWeatherDiv() to create the weather display element on your webpage (just make sure you to copy/import the style from the weather.css file).
+
 ## Features
 - User-Friendly Interface: Provides an intuitive interface for users to enter their location and view weather forecasts.
 - Real-Time Data: Fetches weather data from the Weather API, ensuring up-to-date information.
@@ -12,10 +17,9 @@ displaying weather icons, descriptions, and temperatures.
 - Responsive Design: Adapts to different screen sizes and devices for a seamless viewing experience.
 - Error Handling: Handles errors gracefully and provides informative messages to users.
 
-## Usage
-1. Download or clone the project and run the index.html file to see the project in action on your computer.
-2. Include the buildDynamicWeatherDiv() function in your JavaScript code.
-Call buildDynamicWeatherDiv() to create the weather display element on your webpage (just make sure you to copy/import the style from the weather.css file).
+## Requirements
+Internet connection to fetch weather data from the Weather API.\
+Access to the Weather API with a valid API key.\
 
 ## How it Works
 Creating Weather Element: The createWeatherElement() function creates a weather element containing input and result sections for users to enter their location and view the weather forecast.
@@ -29,7 +33,6 @@ Calc the avarage temperature for the next 2 weeks: The calcAvgTemp() function ca
 Creating Weather Cards: The buildWeatherCardsByCurrDate() function builds weather cards for the upcoming 7 days starting from the current date index.
 
 Creating Weather Card: The buildWeatherCard() function constructs a weather card element for a specific day, including weather icon, description, and temperature.
-
 
 Creating HTML Elements: The getElement() function creates HTML elements with optional properties and attributes.
 
@@ -69,9 +72,4 @@ type WeatherData = {
     };
 };
 ```
-## Requirements
-Internet connection to fetch weather data from the Weather API.
-Access to the Weather API with a valid API key.
-Feel free to customize and integrate this dynamic weather display into your web projects!
-
-
+### ## Feel free to customize and integrate this dynamic weather display into your web projects!
