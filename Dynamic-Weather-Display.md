@@ -13,9 +13,9 @@ displaying weather icons, descriptions, and temperatures.
 - Error Handling: Handles errors gracefully and provides informative messages to users.
 
 ## Usage
-1. Run the index.html file to see the project in action on your computer.
+1. Download or clone the project and run the index.html file to see the project in action on your computer.
 2. Include the buildDynamicWeatherDiv() function in your JavaScript code.
-Call buildDynamicWeatherDiv() to create the weather display element on your webpage (just make sure you to copy the style from the weather.css file).
+Call buildDynamicWeatherDiv() to create the weather display element on your webpage (just make sure you to copy/import the style from the weather.css file).
 
 ## How it Works
 Creating Weather Element: The createWeatherElement() function creates a weather element containing input and result sections for users to enter their location and view the weather forecast.
