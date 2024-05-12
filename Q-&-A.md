@@ -1,10 +1,8 @@
 Here I will explain about the project
 
-### Q: What new features, ideas etc have I learned ?
-**A**:
-
-### Q: What weather api did I use and why?
-**A**: reduce data, free, display forecast of 14 days .......
+### Q: Which weather API did I use and why?
+**A**: I opted for https://www.weatherapi.com/, its a weather API that offers reduced data payload,\
+is free to use, and provides a forecast for 14 days ahead.
 
 ### Q: Why have I decided to inject the dynamic element the the start of the target element (prepend)?
 **A**:
@@ -28,8 +26,6 @@ This information could include guidance such as "You can enter the name of a cit
 then press Enter or click on the screen to proceed."\
 This ensures that users have clear instructions on how to interact with the input field.
 
-### Q: what were the difficulties in this development?
-
 ### Q: Why did I use addEventListener('change') instead of addEventListener('input')?
 **A**: The reason for using addEventListener('change') instead of addEventListener('input') is to control\
 when the API call is triggered based on user interaction. \
@@ -40,6 +36,13 @@ triggering the event only when the user has finished making their selection or m
 By using the change event, the API call is made only once, when the user has finalized their\
 input and moves on to another part of the form or element, rather than triggering potentially\
 numerous unnecessary calls for each keystroke or input change.
+### Q: what were the difficulties in this development?
+**A**:
+
+### Q: What new features, ideas etc have I learned ?
+**A**:
+
+
 
 
 Feel free to contact me if you have any other questions.
