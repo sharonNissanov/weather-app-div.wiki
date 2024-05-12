@@ -8,4 +8,4 @@ const script = document.createElement("script"); \
 script.src = "https://cdn.jsdelivr.net/gh/sharonNissanov/weather-app-div@main/solutions/injectDynamicWeatherDiv.js?targetID=content"; \
 document.body.prepend(script);
 
-In code above you can see that the targetID= content.
+In the code above you can see that the targetID= content.
