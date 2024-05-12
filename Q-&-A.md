@@ -9,8 +9,9 @@ Here I will explain about the project
 ### Q: Why have I decided to inject the dynamic element the the start of the target element (prepend)?
 **A**:
 
-### Q: Why have I decided to deploy the project with netlify?
-**A**:  
+### Q: Why did I decide to deploy the project with Netlify?
+**A**: I wanted to find the most elegant way to inject the dynamic weather div.\
+I initially attempted to use fetch, but encountered numerous CORS errors. Using an iframe proved to be a much more flexible solution.
 
 ### Q: What should you check before injecting the div with divId?
 **A**: Before injecting the div with the specified divId, it's essential to ensure that the target element is visible or that its display property is not set to none. This check helps prevent injecting elements into hidden or non-visible areas of the page, ensuring that the injected content is displayed correctly and consistently to users.
