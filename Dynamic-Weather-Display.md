@@ -72,4 +72,4 @@ type WeatherData = {
     };
 };
 ```
-### ## Feel free to customize and integrate this dynamic weather display into your web projects!
+###Feel free to customize and integrate this dynamic weather display into your web projects!
