@@ -6,9 +6,8 @@ Here I will explain about the project
 ### Q: Why have I decided to inject the dynamic element the the start of the target element (prepend)?
 **A**: 
 
-### Q: what should you check before you enject the div with divId?
-**A**: you should make sure that the target id is visible or its display property is not none
-
+### Q: What should you check before injecting the div with divId?
+**A**: Before injecting the div with the specified divId, it's essential to ensure that the target element is visible or that its display property is not set to none. This check helps prevent injecting elements into hidden or non-visible areas of the page, ensuring that the injected content is displayed correctly and consistently to users.
 
 ### Q: where have i tried to inject the element?
 **A**:
