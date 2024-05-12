@@ -19,7 +19,7 @@ Call buildDynamicWeatherDiv() to create the weather display element on your webp
 
 ## Requirements
 Internet connection to fetch weather data from the Weather API.\
-Access to the Weather API with a valid API key.\
+Access to the Weather API with a valid API key.
 
 ## How it Works
 Creating Weather Element: The createWeatherElement() function creates a weather element containing input and result sections for users to enter their location and view the weather forecast.
