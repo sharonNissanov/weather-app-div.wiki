@@ -23,7 +23,7 @@ This would enhance user-friendliness by providing a more intuitive and accessibl
 **A**: The reason for using addEventListener('change') instead of addEventListener('input') is to control when the API call is triggered based on user interaction. \
 The input event is triggered continuously as the value of an input element changes while the user interacts with it, meaning it fires for every keystroke or change in the input.\
 On the other hand, the change event waits for the input element to lose focus before firing, triggering the event only when the user has finished making their selection or modification.
-By using the change event, the API call is made only once, when the user has finalized their input and moves on to another part of the form or element, \rather than triggering potentially numerous unnecessary calls for each keystroke or input change.
+By using the change event, the API call is made only once, when the user has finalized their input and moves on to another part of the form or element, rather than triggering potentially numerous unnecessary calls for each keystroke or input change.
 
 
 Feel free to contact me if you have any other questions.
