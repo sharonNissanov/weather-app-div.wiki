@@ -6,7 +6,7 @@ Here I will explain about the project
 ### Q: Why have I decided to inject the dynamic element the the start of the target element (prepend)?
 **A**:
 
-### Q: Why have I decided to deploy the project?
+### Q: Why have I decided to deploy the project with netlify?
 **A**:  
 
 ### Q: What should you check before injecting the div with divId?
