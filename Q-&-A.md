@@ -34,13 +34,5 @@ By using the change event, the API call is made only once, when the user has fin
 input and moves on to another part of the form or element, rather than triggering potentially\
 numerous unnecessary calls for each keystroke or input change.
 
-### Q: what were the difficulties in this development?
-**A**:
-
-### Q: What new features, ideas etc have I learned ?
-**A**:
-
-
-
 
 Feel free to contact me if you have any other questions.
