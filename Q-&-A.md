@@ -1,7 +1,9 @@
 Here I will explain about the project
 
-### Q: Why have I decided to inject the dynamic element the the start of the target element (prepend)?
-**A**: 
+### Q: what weather api did i use and why?
+**A**: reduce data, free, display forecast of 14 days .......
+
+
 ### Q: Why have I decided to inject the dynamic element the the start of the target element (prepend)?
 **A**: 
 
