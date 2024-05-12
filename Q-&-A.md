@@ -5,8 +5,7 @@ Here I will explain about the project
 is free to use, and provides a forecast for 14 days ahead.
 
 ### Q: Why did I decide to deploy the project with Netlify?
-**A**: I wanted to find the most elegant way to inject the dynamic weather div.\
-I initially attempted to use fetch, but encountered numerous CORS errors.\
+**A**: I initially attempted to use fetch, but I wanted to find the most elegant way to inject the dynamic weather div.\
 Using an iframe proved to be a much more flexible solution.
 
 ### Q: What should you check before injecting the div with divId?
