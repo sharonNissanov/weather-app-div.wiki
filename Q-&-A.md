@@ -20,3 +20,5 @@ This would enhance user-friendliness by providing a more intuitive and accessibl
 The input event is triggered continuously as the value of an input element changes while the user interacts with it, meaning it fires for every keystroke or change in the input.\
 On the other hand, the change event waits for the input element to lose focus before firing, triggering the event only when the user has finished making their selection or modification.
 
+
+Feel free to contact me if you have any other questions.
