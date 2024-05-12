@@ -1,9 +1,9 @@
 Here I will explain about the project
 
-### Q: What new features, ideas etc have i learned ?
+### Q: What new features, ideas etc have I learned ?
 **A**:
 
-### Q: What weather api did i use and why?
+### Q: What weather api did I use and why?
 **A**: reduce data, free, display forecast of 14 days .......
 
 ### Q: Why have I decided to inject the dynamic element the the start of the target element (prepend)?
