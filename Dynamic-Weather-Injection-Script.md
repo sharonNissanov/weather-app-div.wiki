@@ -1,6 +1,6 @@
 Dynamic Weather Injection Script
 ## What the Script Does?
-This project provides a JavaScript script (injectScriptIntoDiv.js) that dynamically injects an iframe containing weather data into a specified HTML element on a webpage. The weather data is fetched from a weather app deployed on Netlify and displayed within the iframe.
+This project provides a JavaScript script (solutions/appendDynamicWeather1.js) that dynamically injects an iframe containing weather data into a specified HTML element on a webpage. The weather data is fetched from a weather app deployed on Netlify and displayed within the iframe.
 
 ## Why the Script is Useful?
 This script is useful for web developers who want to easily incorporate weather data into their websites.\
