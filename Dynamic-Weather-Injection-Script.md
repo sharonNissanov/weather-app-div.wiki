@@ -8,7 +8,7 @@ By simply including the script and specifying the target HTML element, developer
 
 ## How To Get Started with the Script? 
 1. Include the Script: Add the following script tag to your HTML file to include the injectScriptIntoDiv.js file:\
-script.src = "https://cdn.jsdelivr.net/gh/sharonNissanov/weather-app-div@main/solutions/appendDynamicWeather1.js?targetID=content";
+script.src = "https://cdn.jsdelivr.net/gh/sharonNissanov/weather-app-div@main/solutions/appendDynamicWeather1.js";
 2. Specify the Target Element: Call the injectScriptIntoDiv() function to inject the weather iframe into a specified HTML element.\
 Optionally, you can provide the ID of the target element as a query parameter in the URL, like ?targetID=myElement.
 3. Customize Styles (Optional): If desired, you can customize the styling of the injected iframe by modifying the setIframeContainerStyle() and setIframeStyle() functions within the script.
