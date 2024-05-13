@@ -1,5 +1,15 @@
 Here I will explain about the project
 
+### Q: How to inject the element?
+**A**: Use this code in the console and see that the element has appended:\
+const script = document.createElement("script");\
+script.src = "https://cdn.jsdelivr.net/gh/sharonNissanov/weather-app-div@main/solutions/appendDynamicWeather1.js?targetID=content"; \
+document.body.append(script);
+
+
+**A**: I opted for https://www.weatherapi.com/, its a weather API that offers reduced data payload,\
+is free to use, and provides a forecast for 14 days ahead.
+
 ### Q: Which weather API did I use and why?
 **A**: I opted for https://www.weatherapi.com/, its a weather API that offers reduced data payload,\
 is free to use, and provides a forecast for 14 days ahead.
